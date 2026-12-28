@@ -1,0 +1,631 @@
+{
+ "images": [
+  {
+   "file": "caltech_camera_traps_58a022a4-23d2-11e8-a6a3-ec086b02610b.jpg",
+   "detections": []
+  },
+  {
+   "file": "caltech_camera_traps_5a0e37cc-23d2-11e8-a6a3-ec086b02610b.jpg",
+   "detections": []
+  },
+  {
+   "file": "channel_islands_camera_traps_loc-h500ee05127658_007_194.jpg",
+   "detections": []
+  },
+  {
+   "file": "channel_islands_camera_traps_loc-h500ee07133550_010_643.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.933,
+     "bbox": [
+      0.5843,
+      0.5305,
+      0.1822,
+      0.2259
+     ]
+    }
+   ]
+  },
+  {
+   "file": "corrupt-images/irfanview-can-still-read-me-caltech_camera_traps_5a0e37cc-23d2-11e8-a6a3-ec086b02610b.jpg",
+   "failure": "image access failure",
+   "detections": null
+  },
+  {
+   "file": "corrupt-images/very-corrupt-caltech_camera_traps_58a022a4-23d2-11e8-a6a3-ec086b02610b.jpg",
+   "failure": "image access failure",
+   "detections": null
+  },
+  {
+   "file": "ena24_7904.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.826,
+     "bbox": [
+      0.476,
+      0.4192,
+      0.0922,
+      0.1608
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/bear-DSCF0053.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.933,
+     "bbox": [
+      0.7337,
+      0.6047,
+      0.0904,
+      0.1302
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/bear-DSCF0054.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.935,
+     "bbox": [
+      0.7561,
+      0.6041,
+      0.0983,
+      0.1192
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/bear-DSCF0055.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.935,
+     "bbox": [
+      0.7799,
+      0.5966,
+      0.0878,
+      0.125
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/dan-DSCF0317.JPG",
+   "detections": [
+    {
+     "category": "2",
+     "conf": 0.944,
+     "bbox": [
+      0.7472,
+      0.0,
+      0.1449,
+      0.5222
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/dan-DSCF0318.JPG",
+   "detections": [
+    {
+     "category": "2",
+     "conf": 0.889,
+     "bbox": [
+      0.7382,
+      0.0,
+      0.1414,
+      0.5569
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/dan-DSCF0319.JPG",
+   "detections": [
+    {
+     "category": "2",
+     "conf": 0.92,
+     "bbox": [
+      0.741,
+      0.0,
+      0.1414,
+      0.5583
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/deer-06280077.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.961,
+     "bbox": [
+      0.5817,
+      0.7129,
+      0.2242,
+      0.2309
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/deer-06280078.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.97,
+     "bbox": [
+      0.5397,
+      0.6886,
+      0.177,
+      0.2546
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/deer-06280079.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.971,
+     "bbox": [
+      0.4694,
+      0.6759,
+      0.1936,
+      0.2673
+     ]
+    }
+   ]
+  },
+  {
+   "file": "gratuitous-subfolder/empty-06250019.JPG",
+   "detections": []
+  },
+  {
+   "file": "idaho_camera_traps_loc_0044_loc_0044_im_005629.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.922,
+     "bbox": [
+      0.7656,
+      0.5462,
+      0.0878,
+      0.0605
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.896,
+     "bbox": [
+      0.186,
+      0.4967,
+      0.0571,
+      0.0533
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.847,
+     "bbox": [
+      0.9013,
+      0.5182,
+      0.04,
+      0.0305
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.668,
+     "bbox": [
+      0.2314,
+      0.4895,
+      0.041,
+      0.0533
+     ]
+    }
+   ]
+  },
+  {
+   "file": "idaho_camera_traps_loc_0062_loc_0062_im_004678.jpg",
+   "detections": []
+  },
+  {
+   "file": "island_conservation_camera_traps_dominicanrepublic_camara04_cam0425abril2015_dominicanrepublic_cam0425abril2015_20130824_043601_sunp5152.jpg",
+   "detections": []
+  },
+  {
+   "file": "island_conservation_camera_traps_palau_cam10a_cam10a12122018_palau_cam10a12122018_20181108_174532_rcnx1035.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.827,
+     "bbox": [
+      0.3491,
+      0.4333,
+      0.1005,
+      0.1624
+     ]
+    }
+   ]
+  },
+  {
+   "file": "missouri_camera_traps_Set1_1.02-Agouti_SEQ89823_SEQ89823_IMG_0002.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.744,
+     "bbox": [
+      0.7192,
+      0.499,
+      0.0479,
+      0.1166
+     ]
+    }
+   ]
+  },
+  {
+   "file": "missouri_camera_traps_Set1_1.63-European_Hare_SEQ76872_SEQ76872_IMG_0007.JPG",
+   "detections": []
+  },
+  {
+   "file": "nacti_part1_sub198_FL-16_09_03_2015_FL-16_0089498.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.884,
+     "bbox": [
+      0.6708,
+      0.4088,
+      0.3134,
+      0.2044
+     ]
+    }
+   ]
+  },
+  {
+   "file": "nacti_part3_sub308_CA-11_0001325.jpg",
+   "detections": []
+  },
+  {
+   "file": "snapshot_camdeboo_CDB_S1_A05_A05_R2_CDB_S1_A05_R2_IMAG0084.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.938,
+     "bbox": [
+      0.1902,
+      0.3419,
+      0.0933,
+      0.114
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.886,
+     "bbox": [
+      0.3692,
+      0.3975,
+      0.204,
+      0.2109
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.853,
+     "bbox": [
+      0.7916,
+      0.5274,
+      0.037,
+      0.0445
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.32,
+     "bbox": [
+      0.537,
+      0.4499,
+      0.0428,
+      0.0649
+     ]
+    }
+   ]
+  },
+  {
+   "file": "snapshot_camdeboo_CDB_S1_C07_C07_R2_CDB_S1_C07_R2_IMAG5656.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_enonkishu_ENO_S1_B05_B05_R2_ENO_S1_B05_R2_IMAG0624.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.945,
+     "bbox": [
+      0.5702,
+      0.4695,
+      0.2743,
+      0.2759
+     ]
+    }
+   ]
+  },
+  {
+   "file": "snapshot_enonkishu_ENO_S1_D05_D05_R1_ENO_S1_D05_R1_IMAG1321.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_karoo_KAR_S1_C04_C04_R1_KAR_S1_C04_R1_IMAG5873.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_karoo_KAR_S1_E03_E03_R1_KAR_S1_E03_R1_IMAG0440.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.837,
+     "bbox": [
+      0.5999,
+      0.0839,
+      0.1979,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "file": "snapshot_kgalagadi_KGA_S1_B06_B06_R1_KGA_S1_B06_R1_IMAG2032.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_kgalagadi_KGA_S1_B09_B09_R1_KGA_S1_B09_R1_IMAG0634.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.923,
+     "bbox": [
+      0.667,
+      0.4824,
+      0.113,
+      0.1539
+     ]
+    }
+   ]
+  },
+  {
+   "file": "snapshot_kruger_KRU_S1_25_25_R1_KRU_S1_25_R1_IMAG0012.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.975,
+     "bbox": [
+      0.0,
+      0.0002,
+      0.2952,
+      0.6547
+     ]
+    }
+   ]
+  },
+  {
+   "file": "snapshot_kruger_KRU_S1_3_3_R1_KRU_S1_3_R1_IMAG0713.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_mountain_zebra_MTZ_S1_E05_E05_R3_MTZ_S1_E05_R3_IMAG1169.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_mountain_zebra_MTZ_S1_F04_F04_R1_MTZ_S1_F04_R1_IMAG1143.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_serengeti_S10_D12_D12_R2_S10_D12_R2_IMAG4854.JPG",
+   "detections": []
+  },
+  {
+   "file": "snapshot_serengeti_S5_U10_U10_R4_S5_U10_R4_IMAG3595.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.753,
+     "bbox": [
+      0.1484,
+      0.5989,
+      0.0561,
+      0.0553
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.612,
+     "bbox": [
+      0.0,
+      0.4388,
+      0.1098,
+      0.3118
+     ]
+    }
+   ]
+  },
+  {
+   "file": "special-cases/IMG_0011.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.964,
+     "bbox": [
+      0.338,
+      0.5696,
+      0.2227,
+      0.1556
+     ]
+    },
+    {
+     "category": "2",
+     "conf": 0.884,
+     "bbox": [
+      0.6945,
+      0.2653,
+      0.127,
+      0.449
+     ]
+    }
+   ]
+  },
+  {
+   "file": "special-cases/pCyF1HIMovI.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.967,
+     "bbox": [
+      0.1562,
+      0.2654,
+      0.3805,
+      0.6416
+     ]
+    },
+    {
+     "category": "3",
+     "conf": 0.861,
+     "bbox": [
+      0.0,
+      0.0065,
+      0.3505,
+      0.3578
+     ]
+    },
+    {
+     "category": "3",
+     "conf": 0.372,
+     "bbox": [
+      0.4105,
+      0.0543,
+      0.5891,
+      0.634
+     ]
+    },
+    {
+     "category": "3",
+     "conf": 0.362,
+     "bbox": [
+      0.47,
+      0.0492,
+      0.3808,
+      0.2172
+     ]
+    }
+   ]
+  },
+  {
+   "file": "special-cases/pixnio-5472x3648.jpg",
+   "detections": [
+    {
+     "category": "3",
+     "conf": 0.971,
+     "bbox": [
+      0.3969,
+      0.4262,
+      0.453,
+      0.3204
+     ]
+    }
+   ]
+  },
+  {
+   "file": "special-cases/zebra.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.568,
+     "bbox": [
+      0.9695,
+      0.4609,
+      0.0296,
+      0.3652
+     ]
+    }
+   ]
+  },
+  {
+   "file": "wcs_camera_traps_animals_0090_1439.jpg",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.963,
+     "bbox": [
+      0.0,
+      0.3314,
+      0.3942,
+      0.5842
+     ]
+    },
+    {
+     "category": "1",
+     "conf": 0.307,
+     "bbox": [
+      0.2046,
+      0.2861,
+      0.1411,
+      0.1018
+     ]
+    }
+   ]
+  },
+  {
+   "file": "wcs_camera_traps_animals_0245_1477.jpg",
+   "detections": []
+  },
+  {
+   "file": "wellington_camera_traps_121016192402044a1132.JPG",
+   "detections": [
+    {
+     "category": "1",
+     "conf": 0.862,
+     "bbox": [
+      0.1868,
+      0.234,
+      0.2089,
+      0.2095
+     ]
+    }
+   ]
+  },
+  {
+   "file": "wellington_camera_traps_261215104310005bs372.JPG",
+   "detections": []
+  }
+ ],
+ "detection_categories": {
+  "1": "animal",
+  "2": "person",
+  "3": "vehicle"
+ },
+ "info": {
+  "detection_completion_time": "2026-12-27 21:57:02",
+  "format_version": "1.6",
+  "detector": "mdv5a",
+  "detector_metadata": {
+   "url": "https://github.com/agentmorris/MegaDetector/releases/download/v5.0/md_v5a.0.1.pt",
+   "typical_detection_threshold": 0.2,
+   "conservative_detection_threshold": 0.05,
+   "image_size": 1280,
+   "model_type": "yolov5",
+   "normalized_typical_inference_speed": 1.0,
+   "md5": "60f8e7ec1308554df258ed1f4040bc4f",
+   "megadetector_version": "v5a.0.1"
+  }
+ }
+}
